@@ -11,7 +11,6 @@ def findMaxConsecutiveOnes( nums: list[int]) -> int:
             number_of_ones=0
     if number_of_ones>max:
         max = number_of_ones
-    
     return max
 def main():
     arr = [1,1,0,1,1,1]
